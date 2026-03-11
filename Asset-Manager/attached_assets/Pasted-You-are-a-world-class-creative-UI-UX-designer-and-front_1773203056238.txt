@@ -1,0 +1,133 @@
+You are a world-class creative UI/UX designer and front-end developer.
+
+Your task is to design a BEAUTIFUL, CINEMATIC, and EMOTIONAL romantic birthday website UI theme.
+
+The website is a surprise birthday experience for a girlfriend named "Riya Singh".
+
+The design should feel like a romantic movie intro mixed with a magical love story.
+
+Design requirements:
+
+STYLE & MOOD
+- Romantic
+- Dreamy
+- Elegant
+- Cinematic
+- Magical
+- Soft glowing UI
+- Premium design like Apple / Awwwards websites
+
+COLOR PALETTE
+Use a romantic palette such as:
+- Soft pink
+- Rose gold
+- Deep purple
+- Midnight blue
+- Golden highlights
+- Light glowing gradients
+
+VISUAL EFFECTS
+Include modern immersive effects such as:
+- animated star background
+- floating hearts
+- fireworks celebration
+- glowing particles
+- soft gradient lighting
+- cinematic intro animation
+- smooth transitions
+- glassmorphism UI
+- subtle blur effects
+- glowing buttons
+
+PAGE STRUCTURE
+
+1. Cinematic intro screen
+- Big animated text:
+"A Cinematic Love Story For Riya Singh 💖"
+- Slow fade-in with glowing stars
+
+2. Main birthday screen
+Contains:
+- Title: "Happy Birthday Riya Singh"
+- Date: "12 March"
+- A live countdown timer
+
+3. 3D rotating image carousel
+- floating circular gallery
+- 3D rotation effect
+- smooth animation
+- romantic glow frame
+
+4. Special button
+Button text:
+"Will You Stay Forever? 💍"
+
+Button style:
+- glowing romantic button
+- heart animation when clicked
+- triggers fireworks explosion
+
+5. Secret envelope interaction
+A small floating heart icon 💌.
+
+When clicked:
+- a beautiful animated envelope opens
+- a romantic letter appears
+- typewriter text effect
+- piano music plays
+- background blur
+
+6. Love letter section
+Inside the envelope:
+- elegant typography
+- soft pink glowing text
+- animated typing effect
+
+7. Romantic animations
+Include:
+- heart rain
+- star field
+- fireworks
+- glowing sparkles
+- smooth scrolling
+
+8. Overall feeling
+The entire page should feel like:
+"A magical romantic love story website."
+
+TECH REQUIREMENTS
+- Use HTML + CSS + JavaScript
+- Use modern CSS animations
+- Make UI responsive
+- Use cinematic typography
+- Use smooth transitions
+- Clean professional code
+- Separate HTML, CSS, JS files
+
+IMPORTANT
+Do NOT change the existing logic of the following code features:
+- image carousel
+- countdown timer
+- envelope opening
+- typewriter letter effect
+- fireworks
+- heart rain
+- starfield
+- final explosion button
+
+Instead, ONLY improve:
+- UI design
+- layout
+- animations
+- styling
+- romantic visual effects
+
+OUTPUT FORMAT
+Provide:
+1. Improved HTML structure
+2. Beautiful CSS theme (very detailed)
+3. Improved JS animations if needed
+4. Instructions where to place images/music
+5. Any additional romantic UI enhancements
+
+Make the result look like an award-winning romantic website.
